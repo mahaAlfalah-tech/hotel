@@ -1,0 +1,818 @@
+/* ===== التنسيقات الأساسية ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     
+}
+
+.body {
+    font-family: 'Tajawal', sans-serif;
+    background: #fbeef4;
+    line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+    background-color: #381423;
+    height: 100vh;
+    position: relative;
+    z-index: 1;
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== شريط التنقل ===== */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+    flex-wrap: nowrap;
+    gap: 15px;
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.my-icon {
+    color: #e596b8;
+    font-size: 25px;
+}
+
+.logo-text {
+    color: #fbeef4;
+    font-size: 20px;
+}
+
+/* زر القائمة للموبايل */
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 5px 10px;
+    z-index: 1001;
+    transition: all 0.3s;
+}
+
+.mobile-menu-btn:hover {
+    color: #ffbde6;
+}
+
+/* القائمة المنسدلة */
+.nav-menu {
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    margin: 0 8px;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffbde6;
+}
+
+/* زر إحجز الآن للشاشات الكبيرة */
+.desktop-book-btn {
+    background-color: #9f5787;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.desktop-book-btn:hover {
+    background-color: #974e69;
+    box-shadow: 0px 0px 6px 6px #e9b1c8;
+}
+
+/* زر إحجز الآن داخل القائمة */
+.menu-book-btn {
+    display: none;
+    background-color: #9f5787;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+    margin-top: 15px;
+    text-align: center;
+    width: 90%;
+    max-width: 200px;
+}
+
+.menu-book-btn:hover {
+    background-color: #974e69;
+    box-shadow: 0px 0px 6px 6px rgba(233, 177, 200, 0.5);
+}
+
+/* ===== خلفية الفيديو ===== */
+#bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.2;
+}
+
+/* ===== النص الترويجي ===== */
+.promo-text {
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.promo-text h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.promo-text p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    max-width: 600px;
+    color: #f0d0e0;
+    line-height: 1.6;
+}
+
+/* ===== المميزات الثلاثة ===== */
+.features-container {
+ 
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.f {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: transparent;
+    padding: 5px 0;
+    border-radius: 0;
+}
+
+.f:hover {
+    background-color: transparent;
+    transform: none;
+}
+
+.f h4 {
+    display: inline-block;
+    color: white;
+    font-size: 14px;
+    margin: 0;
+    font-weight: normal;
+}
+
+.f .my-icon {
+    color: #e596b8;
+    font-size: 18px;
+}
+
+/* ===== أزرار الإجراء ===== */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.b {
+    background-color: #a66983;
+    color: white;
+    padding: 17px 25px;
+    border-radius: 30px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.b:hover {
+    background-color: #9f5787;
+}
+
+/* ===== الإحصائيات ===== */
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.stat-item {
+    text-align: center;
+    background-color: transparent;
+    padding: 10px 20px;
+    border-radius: 0;
+}
+
+.stat-item h1 {
+    color: #ffbde6;
+    font-size: 2.2rem;
+    margin-bottom: 0px;
+    font-weight: bold;
+}
+
+.stat-item p {
+    color: white;
+    font-size: 16px;
+    margin-top: 5px;
+    font-weight: normal;
+}
+
+.counter::after {
+    display: none;
+}
+
+/* ===== Media Queries للاستجابة ===== */
+
+/* للأجهزة اللوحية (عرض أقل من 1024px) */
+@media (max-width: 1024px) {
+    header {
+        padding: 15px 20px;
+        height: auto;
+        min-height: 100vh;
+    }
+    
+    .promo-text h1 {
+        font-size: 2.2rem;
+    }
+    
+    .stats-container {
+        gap: 30px;
+    }
+    
+    .stat-item h1 {
+        font-size: 1.8rem;
+    }
+    
+    .stat-item p {
+        font-size: 14px;
+    }
+    
+    .features-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .f h4 {
+        font-size: 15px;
+    }
+    
+    .f .my-icon {
+        font-size: 16px;
+    }
+}
+
+/* للأجهزة اللوحية الصغيرة وعند 968px */
+@media (max-width: 968px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+    }
+    
+    .logo {
+        order: 1;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+        order: 3;
+    }
+    
+    .desktop-book-btn {
+        display: none !important;
+    }
+    
+    /* القائمة المنسدلة */
+    .nav-menu {
+        order: 4;
+        width: 35%;
+        margin-top: 10px;
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 20px;
+        z-index: 1000;
+        background-color: rgba(56, 20, 35, 0.98);
+        border-radius: 0 0 10px 10px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        animation: slideDown 0.3s ease-out;
+    }
+    
+    /* عند تفعيل القائمة */
+    .nav-menu.active {
+        display: block !important;
+    }
+    
+    .nav-links {
+        flex-direction: column;
+        padding: 20px;
+        width: 100%;
+    }
+    
+    .nav-link {
+        padding: 15px;
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        margin: 0;
+        width: 100%;
+        font-size: 17px;
+        transition: all 0.3s;
+    }
+    
+    .nav-link:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        padding-right: 25px;
+    }
+    
+    .nav-link:last-child {
+        border-bottom: none;
+    }
+    
+    /* إظهار زر إحجز الآن داخل القائمة */
+    .menu-book-btn {
+        display: block;
+        margin: 20px auto 10px;
+        animation: fadeIn 0.5s ease-out 0.2s both;
+    }
+    
+    .promo-text h1 {
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+    }
+    
+    .promo-text p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+    
+    .stats-container {
+        gap: 20px;
+    }
+    
+    .stat-item {
+        padding: 8px 15px;
+    }
+    
+    .stat-item h1 {
+        font-size: 1.6rem;
+    }
+    
+    .stat-item p {
+        font-size: 13px;
+    }
+    
+    .features-container {
+   
+        gap: 10px;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 15px;
+    }
+    
+    .b {
+        width: 100%;
+        max-width: 300px;
+        justify-content: center;
+    }
+    
+    /* أنيميشن للقائمة */
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+}
+
+
+
+/* للشاشات الكبيرة جداً (عرض أكثر من 1440px) */
+@media (min-width: 1440px) {
+    .promo-text h1 {
+        font-size: 3.2rem;
+    }
+    
+    .promo-text p {
+        font-size: 1.2rem;
+        max-width: 700px;
+    }
+    
+    .stats-container {
+        gap: 80px;
+    }
+    
+    .stat-item {
+        min-width: 160px;
+        padding: 15px 30px;
+    }
+    
+    .stat-item h1 {
+        font-size: 2.5rem;
+    }
+    
+    .stat-item p {
+        font-size: 18px;
+    }
+    
+    .features-container {
+        gap: 30px;
+    }
+    
+    .f h4 {
+        font-size: 17px;
+    }
+    
+    .f .my-icon {
+        font-size: 22px;
+    }
+}
+
+
+
+
+/* قسم التراث والتميز */
+.heritage-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 90px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: #fff;
+    overflow-x: hidden;
+    font-family: 'Tajawal', sans-serif;
+    line-height: 2.4;
+}
+
+
+
+/* العناوين */
+.heritage-subtitle {
+    color: #9f5787;
+  
+}
+
+.heritage-title {
+    color: #9f5787;
+    font-size: 1.8rem;
+}
+
+.description-text {
+    color: #581c44;
+    font-size: 1.1rem;
+    line-height: 1.6;
+
+}
+
+/* صفوف المميزات */
+.features-row {
+    display: flex;
+    gap: 165px;
+    margin-top: 10px;
+}
+
+
+/* عنصر الميزة */
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+   
+}
+
+
+.feature-icon-box {
+    width: 70px;
+    height: 65px;
+    background-color: #e8dce1;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    
+   
+}
+
+.feature-icon {
+    color: #9f5787;
+    font-size: 24px;
+    padding: 20px 22px;
+}
+
+
+.feature-title {
+    color: #9f5787;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.feature-description {
+    color: #581c44;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-top: 6px;
+}
+
+
+
+
+/* ================= Animations ================= */
+
+/* حركة ظهور من الأسفل */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* حركة ظهور من اليمين */
+@keyframes fadeRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ================= تطبيق الحركات ================= */
+
+/* العناوين */
+.heritage-subtitle {
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.heritage-title {
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards;
+    animation-delay: 0.2s;
+}
+
+/* الوصف */
+.description-text {
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.description-text:nth-child(1) {
+    animation-delay: 0.4s;
+}
+
+.description-text:nth-child(2) {
+    animation-delay: 0.6s;
+}
+
+/* المميزات */
+.feature-item {
+    opacity: 0;
+    animation: fadeRight 0.8s ease forwards;
+}
+
+/* تأخير تدريجي لكل عنصر */
+.features-row .feature-item:nth-child(1) {
+    animation-delay: 0.8s;
+}
+
+.features-row .feature-item:nth-child(2) {
+    animation-delay: 1s;
+}
+
+.second-row .feature-item:nth-child(1) {
+    animation-delay: 1.2s;
+}
+
+.second-row .feature-item:nth-child(2) {
+    animation-delay: 1.4s;
+}
+
+/* ================= Icon Hover Luxury Effect ================= */
+
+.feature-icon-box {
+    transition: 
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        background-color 0.4s ease;
+    cursor: pointer;
+}
+
+.feature-icon {
+    transition: transform 0.4s ease, color 0.4s ease;
+}
+
+/* عند المرور بالماوس */
+.feature-item:hover .feature-icon-box {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 18px 35px rgba(159, 87, 135, 0.35);
+    background-color: #9f5787;
+}
+
+.feature-item:hover .feature-icon {
+    transform: rotate(-8deg) scale(1.15);
+    color: #ffffff;
+}
+
+
+
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+
+
+/* الأجهزة اللوحية (768px) */
+@media (max-width: 940px) {
+    .heritage-section {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 40px;
+    }
+    
+    .heritage-content {
+        width: 100%;
+    }
+    
+    .heritage-title {
+        font-size: 1.8rem;
+    }
+    
+    .description-text {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    
+    .features-row {
+        flex-direction: column;
+        gap: 25px;
+    }
+    
+    .second-row {
+        margin-top: 25px;
+    }
+    
+    .feature-item {
+        gap: 15px;
+    }
+    
+ 
+}
+
+footer.footer {
+    direction: ltr;
+  background: #522639;
+  color: #eee;
+  padding: 60px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-box {
+  flex: 1 1 230px;
+  min-width: 230px;
+}
+
+.footer-box h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #ff8ecf;
+}
+
+.footer-box p,
+.footer-box a {
+  font-size: 14px;
+  color: #ddd;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin-bottom: 8px;
+}
+
+.footer-box a:hover {
+  color: #ffbde6;
+}
+
+
+.footer-bottom {
+  padding-top: 20px;
+  border-top: 1px solid #444;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+}
+
+.footer-bottom p {
+  margin: 5px 0;
+}
+
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-left: 10px;
+  border-radius: 50%;
+  background: #ff8ecf;
+  color: #1d1c1f;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #ffbde6;
+}
+
